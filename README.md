@@ -24,7 +24,7 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 
 <a href="https://www.hipuku.dev/work/haus"><img src="assets/logos/haus.svg" alt="haus" width="260" align="left"></a>
 
-**A token-first React design system.** W3C DTCG tokens in OKLCH, 23 accessible components and five packages on npm.
+**A token-first React design system.** W3C DTCG tokens in OKLCH, 23 accessible components and seven packages on npm.
 
 [Storybook](https://haus.hipuku.dev) · [Source](https://github.com/hipuku/haus) · [Case study](https://www.hipuku.dev/work/haus)
 
