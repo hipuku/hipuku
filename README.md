@@ -24,7 +24,7 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 
 <a href="https://www.hipuku.dev/work/haus"><img src="assets/logos/haus.svg" alt="haus" width="260" align="left"></a>
 
-**A token-first React design system.** W3C DTCG tokens in OKLCH, 20 accessible components and five packages on npm.
+**A token-first React design system.** W3C DTCG tokens in OKLCH, 23 accessible components and five packages on npm.
 
 [Storybook](https://haus.hipuku.dev) · [Source](https://github.com/hipuku/haus) · [Case study](https://www.hipuku.dev/work/haus)
 
@@ -137,4 +137,4 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 
 Before this: front-end and test automation on a workflow-automation and messaging platform (React and TypeScript features, a Cucumber BDD regression suite, K6 canary and load tests, GitHub Actions), custom websites for clients, from brief to launch, and [maple](https://maple-demo.hipuku.dev), an app where a design studio keeps its clients' brands. Design and development work has won Indigo Awards Gold for Website Design (2024, 2026) and Mobile App (2025).
 
-On npm: [haus-tokens](https://www.npmjs.com/package/haus-tokens) · [haus-components](https://www.npmjs.com/package/haus-components) · [haus-colour-utils](https://www.npmjs.com/package/haus-colour-utils) · [haus-colour-names](https://www.npmjs.com/package/haus-colour-names) · [haus-style-probe](https://www.npmjs.com/package/haus-style-probe)
+On npm: [@hipuku/tokens](https://www.npmjs.com/package/@hipuku/tokens) · [haus-components](https://www.npmjs.com/package/haus-components) · [@hipuku/colour](https://www.npmjs.com/package/@hipuku/colour) · [@hipuku/style-probe](https://www.npmjs.com/package/@hipuku/style-probe) · [@hipuku/dtcg](https://www.npmjs.com/package/@hipuku/dtcg)
