@@ -58,15 +58,6 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 <br clear="left">
 <br>
 
-<a href="https://www.hipuku.dev/work/pendula-web"><img src="assets/logos/pendula.png" alt="pendula" width="260" align="left"></a>
-
-**The design system behind pendula.com.** One class name for each pattern in Figma and in Webflow, spacing in multiples of eight, and eight pages of documentation. Still running three years after I handed it over.
-
-[Live site](https://www.pendula.com) · [Case study](https://www.hipuku.dev/work/pendula-web)
-
-<br clear="left">
-<br>
-
 <br>
 <br>
 
