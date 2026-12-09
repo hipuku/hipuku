@@ -133,11 +133,11 @@ Also: [core](https://core.hipuku.dev), a team decision log with permission-gated
 
 <img src="assets/headings/writing-grey.png" alt="writing" height="29">
 
-- [The Default Is Not a Design Decision](https://www.hipuku.dev/writing/the-default-is-not-a-design-decision): how the design industry built the infrastructure of sameness, and called it best practice.
+- [The Default Is Not a Design Decision](https://www.hipuku.dev/writing/the-default-is-not-a-design-decision): how the design industry built the infrastructure of sameness, and called it best practice. Featured in UX Collective, UX Design Weekly, Sidebar and HeyDesigner.
 - [The Language We Never Agreed On](https://www.hipuku.dev/writing/the-language-we-never-agreed-on): ten years of design tokens, several competing formats, and the shared language that never arrived.
 - [Motion Deserves Better Than a Prop](https://www.hipuku.dev/writing/motion-deserves-better-than-a-prop): what we lost when animation became a component and time stopped mattering.
-- [What the 500 in Blue-500 Means](https://www.hipuku.dev/writing/what-the-500-in-blue-500-means): how colour palettes number their shades, and why blue-500 means something different in each one.
-- [Where the Disabled Button Got Its Rule](https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule): what Apple’s 1980 rules said about greyed-out commands.
+- [What the 500 in Blue-500 Means](https://www.hipuku.dev/writing/what-the-500-in-blue-500-means): how colour palettes number their shades, and why blue-500 means something different in each one. Featured in TLDR Design, HeyDesigner, Tailwind Weekly and Accessibility Weekly.
+- [Where the Disabled Button Got Its Rule](https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule): what Apple’s 1980 rules said about greyed-out commands. Featured in Sidebar, TLDR Design, dxsrc, HeyDesigner, UX Design Weekly and Accessibility Weekly.
 
 <br>
 
