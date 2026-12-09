@@ -24,9 +24,9 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 
 <a href="https://www.hipuku.dev/work/haus"><img src="assets/logos/haus.svg" alt="haus" width="260" align="left"></a>
 
-**A token-first React design system.** W3C DTCG tokens in OKLCH, 23 accessible components and seven packages on npm.
+**A token-first React design system.** W3C DTCG tokens in OKLCH, 23 accessible components and seven packages on npm. core, vault, drift and maple install it. It ships a Claude skill: given the same page brief, Claude Code wrote 9 raw values and 7 primitive token reads without it, and none with it.
 
-[Storybook](https://haus.hipuku.dev) · [Source](https://github.com/hipuku/haus) · [Case study](https://www.hipuku.dev/work/haus)
+[Docs](https://docs.hipuku.dev) · [Storybook](https://haus.hipuku.dev) · [Source](https://github.com/hipuku/haus) · [Case study](https://www.hipuku.dev/work/haus)
 
 <br clear="left">
 <br>
@@ -40,23 +40,37 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 <br clear="left">
 <br>
 
-<a href="https://core.hipuku.dev"><img src="assets/logos/core.svg" alt="core" width="260" align="left"></a>
-
-**A team decision log.** ADRs with a permission-gated lifecycle, two audit trails, and GitHub citations that report when the cited code changes.
-
-[Demo](https://core.hipuku.dev) · [Source](https://github.com/hipuku/core)
-
-<br clear="left">
-<br>
-
 <a href="https://www.hipuku.dev/work/vault"><img src="assets/logos/vault.svg" alt="vault" width="260" align="left"></a>
 
-**An offline Mac app for colours, fonts, palettes and type scales.** Electron, React and SQLite, with a typed IPC boundary.
+**An offline Mac app for colours, fonts, palettes and type scales.** Electron, React and SQLite, with a typed IPC boundary. I use it on my own projects; v0.3.1 shipped in November.
 
 [Download](https://github.com/hipuku/vault/releases/latest) · [Source](https://github.com/hipuku/vault) · [Case study](https://www.hipuku.dev/work/vault)
 
 <br clear="left">
 <br>
+
+<a href="https://www.hipuku.dev/work/maple"><img src="assets/logos/maple.png" alt="maple" width="260" align="left"></a>
+
+**Where three design studios keep their clients' brands.** Colours with their print references, typefaces, logos and files in one place, and a read-only link for each client. Next.js and Postgres with row-level security.
+
+[Demo](https://maple-demo.hipuku.dev) · [Case study](https://www.hipuku.dev/work/maple)
+
+<br clear="left">
+<br>
+
+<a href="https://www.hipuku.dev/work/pendula-web"><img src="assets/logos/pendula.png" alt="pendula" width="260" align="left"></a>
+
+**The design system behind pendula.com.** One class name for each pattern in Figma and in Webflow, spacing in multiples of eight, and eight pages of documentation. Still running three years after I handed it over.
+
+[Live site](https://www.pendula.com) · [Case study](https://www.hipuku.dev/work/pendula-web)
+
+<br clear="left">
+<br>
+
+<br>
+<br>
+
+<img src="assets/headings/tools-grey.png" alt="tools" height="29">
 
 <a href="https://www.hipuku.dev/work/kern"><img src="assets/logos/kern.svg" alt="kern" width="260" align="left"></a>
 
@@ -66,10 +80,6 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 
 <br clear="left">
 <br>
-<br>
-<br>
-
-<img src="assets/headings/tools-grey.png" alt="tools" height="29">
 
 <a href="https://tokenise.hipuku.dev"><img src="assets/logos/tokenise.svg" alt="tokenise" width="260" align="left"></a>
 
@@ -109,6 +119,11 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 <br>
 <br>
 
+Also: [core](https://core.hipuku.dev), a team decision log with permission-gated decision records and GitHub citations that report when the cited code changes. [Source](https://github.com/hipuku/core)
+
+<br>
+<br>
+
 <img src="assets/headings/snippets-grey.png" alt="snippets" height="29">
 
 <p>
@@ -135,6 +150,6 @@ Open to collaboration, so if something here sounds like your kind of thing, say 
 
 <br>
 
-Before this: front-end and test automation on a workflow-automation and messaging platform (React and TypeScript features, a Cucumber BDD regression suite, K6 canary and load tests, GitHub Actions), custom websites for clients, from brief to launch, and [maple](https://maple-demo.hipuku.dev), an app where a design studio keeps its clients' brands. Design and development work has won Indigo Awards Gold for Website Design (2024, 2026) and Mobile App (2025).
+Before this: at Pendula, after the website design system, front-end and test automation on the product (React and TypeScript features, a Cucumber BDD regression suite, K6 canary and load tests, GitHub Actions), and custom websites for clients, from brief to launch. Design and development work has won Indigo Awards Gold for Website Design (2024, 2026) and Mobile App (2025).
 
 On npm: [@hipuku/tokens](https://www.npmjs.com/package/@hipuku/tokens) · [haus-components](https://www.npmjs.com/package/haus-components) · [@hipuku/colour](https://www.npmjs.com/package/@hipuku/colour) · [@hipuku/style-probe](https://www.npmjs.com/package/@hipuku/style-probe) · [@hipuku/dtcg](https://www.npmjs.com/package/@hipuku/dtcg)
